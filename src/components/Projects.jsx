@@ -109,7 +109,7 @@ function ProjectCard({ project }) {
         {project.desc}
       </p>
 
-      {/* Tech tags */}
+      {/* Tech-tags */}
       <div style={{ display: "flex", flexWrap: "wrap", gap: "6px", marginBottom: "1.25rem" }}>
         {project.tags.map((tag) => (
           <span key={tag} style={{
