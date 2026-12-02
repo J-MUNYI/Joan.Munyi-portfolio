@@ -10,7 +10,7 @@ const timeline = [
     ],
   },
   {
-    role: "Full stack Dev",
+    role: "Full stack Developer",
     org: "MERN Stack Development",
     date: "2025 – Present",
     points: [
