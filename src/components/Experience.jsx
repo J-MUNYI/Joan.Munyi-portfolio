@@ -35,7 +35,7 @@ const timeline = [
     org: "KU - Mama Ngina University College",
     date: "2024 – Present",
     points: [
-      "Coursework: Data Structures & Algorithms, Object Oriented Programming (Java), Web Development, System Analysis and Design, Software Testing and Quality Assurance, Database Systems (SQL), OS etc",
+      "Coursework: Data Structures and Algorithms, Object Oriented Programming (Java), Web Development, System Analysis and Design, Software Testing and Quality Assurance, Database Systems (SQL), OS etc",
       "Actively building real projects outside class to extend academic knowledge.",
     ],
   },
