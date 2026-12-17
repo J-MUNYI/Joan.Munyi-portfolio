@@ -35,15 +35,15 @@ const projects = [
     repoUrl: "https://github.com/J-MUNYI",
   },
   {
-    id: "elimu", initials: "ET", name: "Elimu Track",
-    statusLabel: "In Progress", isLive: false,
+    id: "esmart", initials: "ES", name: "Esmart",
+    statusLabel: "Live Soon", isLive: false,
     statusColor: "#f5a623",
     statusBg: "rgba(245,166,35,0.08)", statusBorder: "rgba(245,166,35,0.3)",
     iconBg: "rgba(245,166,35,0.1)", iconColor: "#f5a623",
-    desc: "Student progress tracker for learners and educators — log grades, set goals, and visualise academic performance. Built with the CBC curriculum in mind.",
-    tags: ["React", "Node.js", "MongoDB", "JWT", "Express"],
+    desc: "Online beauty shop where customers can create an account and log in, browse available products, add items to their cart, and reach the shop directly through WhatsApp and its social media pages. Built from scratch for a real beauty business.",
+    tags: ["React", "Node.js", "Express", "MongoDB", "JWT"],
     liveUrl: null,
-    repoUrl: "https://github.com/J-MUNYI",
+    repoUrl: "https://github.com/J-MUNYI/Esmart",
   },
 ];
 
