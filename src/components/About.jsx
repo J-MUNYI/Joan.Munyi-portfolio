@@ -31,12 +31,12 @@ const exploring = [
   {
     icon: FiSettings,
     title: "Software Architecture",
-    desc:"Learning scalable backend patterns, system design, database optimization, and distributed application concepts.",
+    desc: "Learning scalable backend patterns, system design, database optimization, and distributed application concepts.",
   },
   {
     icon: GiArtificialIntelligence,
-    title: "AI-Powered Apps",
-    desc: "Integrating AI capabilities into practical software applications and exploring RAG based systems.",
+    title: "Data Science & AI",
+    desc: "Studying data analytics, Python and machine learning through the ALX Data Science track (in progress), with a focus on applying AI in real software, including LLM integration and RAG based systems.",
   },
   {
     icon: FaCoins,
@@ -44,7 +44,6 @@ const exploring = [
     desc: "Building decentralized applications, exploring blockchain based solutions and smart contract integration.",
   },
 ];
-
 export default function About() {
   return (
     <section
