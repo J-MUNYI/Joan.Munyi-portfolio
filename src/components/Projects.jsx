@@ -41,7 +41,7 @@ const projects = [
     statusBg: "rgba(245,166,35,0.08)", statusBorder: "rgba(245,166,35,0.3)",
     iconBg: "rgba(245,166,35,0.1)", iconColor: "#f5a623",
     desc: "Online beauty shop where customers can create an account and log in, browse available products, add items to their cart, and reach the shop directly through WhatsApp and its social media pages. Makes client interaction way effficient.",
-    tags: ["React", "Node.js", "Postman", "MongoDB", "JWT, Cloudinary"],
+    tags: ["React", "Node.js", "Postman", "Express", "MongoDB", "JWT, Cloudinary"],
     liveUrl: null,
     repoUrl: "https://github.com/J-MUNYI/Esmart",
   },
