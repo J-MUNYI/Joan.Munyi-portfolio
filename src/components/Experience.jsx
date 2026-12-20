@@ -2,7 +2,7 @@ const timeline = [
   {
     role: "Software Developer",
     org: "Enkaare LLC",
-    date: "May 2026 – Sep. 2026",
+    date: "May 2026 – November 2026",
     points: [
       "Work as a software developer in an agile team, building features for both web and mobile products.",
       "Take part in development sprints and turn Figma designs into responsive React and React Native screens, connecting them to backend APIs.",
@@ -25,7 +25,7 @@ const timeline = [
     org: "Self-Employed · Nairobi, Kenya",
     date: "May 2024 – Present",
     points: [
-      "Founded and operate a small business selling handmade beaded jewellery and beauty products.",
+      "Founded and operate a small business selling handmade beaded jewellery and other related accessories.",
       "Handle product design, inventory, pricing, Instagram content creation, and fulfilment.",
       "Built a loyal repeat customer base through consistent branding and personalised service.",
     ],
